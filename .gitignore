@@ -1,0 +1,7 @@
+# Only the seller-intelligence platform doc is in scope for this repo.
+# Exclude all other ideas / scratch material.
+*
+!.gitignore
+!idea_4_listing_optimizer/
+idea_4_listing_optimizer/*
+!idea_4_listing_optimizer/seller_intelligence_platform.md
